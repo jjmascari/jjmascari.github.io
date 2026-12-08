@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Justin Mascari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="index.html">Justin Mascari</a>
+    <ul>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="page-header">
+    <div class="wrap">
+      <h1>About</h1>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about-text clearfix">
+      <img class="about-photo" src="websitepfp.jpg" alt="Justin Mascari">
+      <p>
+        I'm a recent physics and astrophysics graduate from UC San Diego who is interested
+        in bridging the connection between the overall structure and evolution of galaxies
+        and their individual constituents. I am currently doing
+        post-baccalaureate research before applying to astronomy/physics PhD programs. My work sits
+        in the interstellar medium, using dust and gas tracers to find molecular hydrogen
+        that's invisible to standard CO surveys. Outside research, I also mentor and tutor students with a
+        variety of ages and backgrounds.
+      </p>
+      <p>
+        Ever since I was 11 years old, I have been captivated by the deep unknown of our universe. I developed
+        a passion for learning about physics and astronomy, which has led me to wonder why our universe is the way
+        it is. I now focus this curiosity into my research and attempt to answer new and unique questions that may
+        help explain the structure of our universe. I am actively working towards making this my full-time career to facilitate new scientific discoveries and help teach and inspire others who share the same curiosity.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Justin Mascari
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

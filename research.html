@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research — Justin Mascari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="index.html">Justin Mascari</a>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="page-header">
+    <div class="wrap">
+      <h1>Research</h1>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <div class="research-item">
+        <div class="tag">2026 – present</div>
+        <div>
+          <h3>Gravitational-wave paleontology: the GROWL catalog</h3>
+          <p>
+            Working with Prof. Floor Broekgaarden in UC San Diego's Gravitational Wave
+            Paleontology Lab on GROWL, a catalog that brings together population synthesis
+            codes such as COMPAS from across the field, so that predictions
+            for compact object mergers can be compared side by side and traced
+            back to the massive binaries that produced them.
+          </p>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <div class="tag">2024 – present</div>
+        <div>
+          <h3>CO-dark molecular hydrogen in M31 &amp; M33</h3>
+          <p>
+            Working with Prof. Karin Sandstrom to map H₂ that standard CO surveys miss,
+            using dust emission as an independent tracer of total gas column in the
+            Andromeda and Triangulum galaxies. Results published as a first-author
+            <a href="#publications">Research Note in RNAAS</a> (2026).
+          </p>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <div class="tag">Interests</div>
+        <div>
+          <h3>Galaxy evolution &amp; black holes</h3>
+          <p>
+            My interests include studying how galaxies change over time and how black holes within
+            these galaxies co-evolve with their host environments. I am also interested in the detection of
+            these black holes themselves through the use of gravitational waves and their electromagnetic counterparts.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <h2>Publications</h2>
+
+      <div class="pub">
+        <span class="status published">Published</span>
+        <h3><a href="https://doi.org/10.3847/2515-5172/aec95b" target="_blank" rel="noopener">CO-dark H<sub>2</sub> Fractions in M33 and M31 as a Function of Metallicity</a></h3>
+        <div class="authors"><strong>J. J. Mascari</strong>, M. P. Busch, K. M. Sandstrom</div>
+        <div class="journal"><em>Research Notes of the AAS</em>, 2026 · <a href="https://doi.org/10.3847/2515-5172/aec95b" target="_blank" rel="noopener">doi:10.3847/2515-5172/aec95b</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Justin Mascari
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
